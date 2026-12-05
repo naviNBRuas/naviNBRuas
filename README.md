@@ -58,6 +58,9 @@ Forensics · VAPT · Excel VBA · OS Security · IA-CM · LGPD · Drone Ops</sub
 ## 🔗 Connect with Me
 
 <p align="center">
+  <a href="mailto:contact@navinbruas.com">
+    <img src="https://img.shields.io/badge/Email-contact%40navinbruas.com-0A66C2?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email: contact@navinbruas.com" />
+  </a>
   <a href="https://github.com/naviNBRuas" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
